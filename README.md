@@ -4,7 +4,7 @@ MBA graduate (Sustainable Enterprise, People Analytics) from RMIT University and
 I'm interested in sustainability, strategy and operations, and I build my own tools to understand problems.
 
 **Projects**
-- [Corporate Sustainability Intelligence](https://github.com/prathapP17/Company-Sustainability-Benchmark): benchmarks 10 global companies' sustainability disclosures, with every value traced to its source page.
+- [Corporate Sustainability Intelligence](https://github.com/prathapP17/Company-Sustainability-Benchmark): benchmarks 117 global companies' sustainability disclosures, with every value traced to its source page.
 - [Career Intelligence](https://github.com/prathapP17/JobSearch): a private, local job-search workspace that explains its matches.
 
 Both were built with AI coding agents (Claude Code) working to my requirements, rules and reviews.
