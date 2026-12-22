@@ -1,12 +1,13 @@
-### Hi, I'm Prathap 👋
+### Hi, I'm Prathap
 
-MBA graduate (Sustainable Enterprise, People Analytics) from RMIT University and an electrical engineer by training.
-I'm interested in sustainability, strategy and operations, and I build my own tools to understand problems.
+MBA graduate (RMIT University, Melbourne) and electrical engineer, looking for roles in **sustainable business development**.
+
+I won 20+ freelance clients in person while studying, and I build tools that turn sustainability disclosures into evidence.
 
 **Projects**
-- [Corporate Sustainability Intelligence](https://github.com/prathapP17/Company-Sustainability-Benchmark): benchmarks 117 global companies' sustainability disclosures, with every value traced to its source page.
-- [Career Intelligence](https://github.com/prathapP17/JobSearch): a private, local job-search workspace that explains its matches.
+- [Corporate Sustainability Intelligence](https://github.com/prathapP17/corporate-sustainability-intelligence): sustainability disclosures of 117 global companies, 106 in detail. Every value cites its source.
+- [Career Intelligence](https://github.com/prathapP17/career-intelligence): a private job-search workspace that runs locally and explains its matches.
 
-Both were built with AI coding agents (Claude Code) working to my requirements, rules and reviews.
+I set the requirements, rules and checks. The code was written mostly by AI coding agents (Claude Code).
 
-**Portfolio:** [prathapp17.github.io](https://prathapp17.github.io)
+[Portfolio](https://prathapp17.github.io) · [LinkedIn](https://www.linkedin.com/in/prathap-prakash-90b327200/)
